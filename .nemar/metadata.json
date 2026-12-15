@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yuriy Mishchenko": {},
+    "Murat Kaya": {},
+    "Mustafa Kemal Binli": {},
+    "Erkan Ozbay": {},
+    "Hilmi Yanar": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.5554552.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.211",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001561",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001561",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Experiment FREEFORM-SubjectC-151210-2States",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "31.87 GB (32601 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG recording of motor imagery (left/right hand, two-state free-form paradigm) from a single participant, sampled at 200 Hz. The data originate from a large EEG motor imagery dataset for brain-computer interfaces and have been converted to BIDS in BrainVision format with signals unchanged. The recording totals roughly 0.4 hours.",
+  "methods_description": "The original MATLAB (.mat) recording was converted to BIDS using MNE-BIDS in BrainVision format without altering the signals. EEG was sampled at 200 Hz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "left/right hand imagery"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "5903b979d32b7e3d97a761a6b7f6796279b77ab461e2358ca1c78feaef3e57c1"
+}
