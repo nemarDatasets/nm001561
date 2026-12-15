@@ -1,0 +1,18 @@
+{
+  "dataset_title": "Experiment FREEFORM-SubjectC-151210-2States",
+  "qc_passed": true,
+  "modality": "eeg",
+  "tier": "light",
+  "neuralreport_mode": "raw",
+  "n_subjects": 1,
+  "n_recordings": 1,
+  "n_recordings_discovered": 1,
+  "recording_hours": 0.39694444444444443,
+  "sampling_frequencies_hz": [
+    200
+  ],
+  "channel_counts": [
+    22
+  ],
+  "bad_channel_fraction": 0.0
+}

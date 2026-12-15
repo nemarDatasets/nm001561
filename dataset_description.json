@@ -1,0 +1,30 @@
+{
+  "Name": "Experiment FREEFORM-SubjectC-151210-2States",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Yuriy Mishchenko",
+    "Murat Kaya",
+    "Mustafa Kemal Binli",
+    "Erkan Ozbay",
+    "Hilmi Yanar"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/sdata.2018.211"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.21.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.5554552.v1",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0"
+}
