@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Experiment FREEFORM-SubjectC-151210-2States",
-  "description": "Raw EEG recording of a single participant performing freeform motor imagery with two mental states, converted to BIDS from the figshare deposit of a large EEG motor imagery dataset for brain-computer interfaces. The recording is about 0.4 hours long, with 22 EEG channels sampled at 200 Hz, stored in BrainVision format.",
-  "methods_description": "The original MATLAB (.mat) recording file was converted to BIDS using MNE-BIDS with the signals left unchanged. The data are one continuous BrainVision EEG recording of 22 channels at 200 Hz for the FREEFORM task.",
+  "title": "FREEFORM motor imagery and idle-state 22-channel EEG recording (Figshare 4990364)",
+  "description": "A single-participant, 22-channel EEG recording of freeform motor imagery and idle states, sampled at 200 Hz and lasting about 0.4 hours. It is a BIDS conversion of one recording from a large motor imagery EEG dataset for brain-computer interface research. The signals are unchanged from the original deposit.",
+  "methods_description": "The original .mat recording was converted to BIDS with MNE (MNE-BIDS), leaving the signals unchanged. The result is one continuous BrainVision EEG recording with 22 EEG channels at 200 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,15 +21,20 @@
       "term": "motor imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "idle state"
     },
     {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -71,5 +76,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "51729cf8092c0622171252602f3ef5b420af356c2544579c44ce466c8cd84da1"
+  "source_hash": "28137e464316ed2a1d32b34b26416306c97401852299658b40f8686585fedba8"
 }
