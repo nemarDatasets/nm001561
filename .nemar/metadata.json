@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Experiment FREEFORM-SubjectC-151210-2States",
+  "description": "Raw EEG recording of a single participant performing freeform motor imagery with two mental states, converted to BIDS from the figshare deposit of a large EEG motor imagery dataset for brain-computer interfaces. The recording is about 0.4 hours long, with 22 EEG channels sampled at 200 Hz, stored in BrainVision format.",
+  "methods_description": "The original MATLAB (.mat) recording file was converted to BIDS using MNE-BIDS with the signals left unchanged. The data are one continuous BrainVision EEG recording of 22 channels at 200 Hz for the FREEFORM task.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Yuriy Mishchenko": {},
     "Murat Kaya": {},
@@ -8,6 +13,25 @@
     "Erkan Ozbay": {},
     "Hilmi Yanar": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5554552.v1",
@@ -30,14 +54,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Experiment FREEFORM-SubjectC-151210-2States",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "31.87 GB (32601 files)"
   ],
@@ -50,26 +71,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw EEG recording of motor imagery (left/right hand, two-state free-form paradigm) from a single participant, sampled at 200 Hz. The data originate from a large EEG motor imagery dataset for brain-computer interfaces and have been converted to BIDS in BrainVision format with signals unchanged. The recording totals roughly 0.4 hours.",
-  "methods_description": "The original MATLAB (.mat) recording was converted to BIDS using MNE-BIDS in BrainVision format without altering the signals. EEG was sampled at 200 Hz.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "left/right hand imagery"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "5903b979d32b7e3d97a761a6b7f6796279b77ab461e2358ca1c78feaef3e57c1"
+  "source_hash": "51729cf8092c0622171252602f3ef5b420af356c2544579c44ce466c8cd84da1"
 }
