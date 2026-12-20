@@ -1,2 +1,6 @@
-1.0.0 2026-12-15
+1.0.1	2026-12-20
+  - Documented verified Toros University and Mersin University Ethics Committees approval.
+  - Added the official CC0-1.0 LICENSE.
+  - Documented the 22-channel, 200 Hz recording details and complete Directory layout.
+1.0.0	2026-12-15
   - Initial BIDS conversion from doi:10.6084/m9.figshare.5554552.v1 version 1.
