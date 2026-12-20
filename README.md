@@ -1,4 +1,4 @@
-# Experiment FREEFORM-SubjectC-151210-2States
+# FREEFORM motor imagery and idle-state 22-channel EEG recording (Figshare 4990364)
 
 Raw EEG motor imagery recording from 1 participant (`sub-01`), with 0 sessions and 1 continuous BrainVision EEG recording. The recording is 0.3969 hours long, uses task `FREEFORM`, contains 22 EEG channels, and was sampled at 200 Hz.
 

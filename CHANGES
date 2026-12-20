@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+  - Updated dataset Name and README.md heading to remove raw participant alias and recording date code.
+
 1.0.1	2026-12-20
   - Documented verified Toros University and Mersin University Ethics Committees approval.
   - Added the official CC0-1.0 LICENSE.

@@ -1,5 +1,5 @@
 {
-  "Name": "Experiment FREEFORM-SubjectC-151210-2States",
+  "Name": "FREEFORM motor imagery and idle-state 22-channel EEG recording (Figshare 4990364)",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -29,5 +29,5 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
