@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Experiment FREEFORM-2States (Freeform Motor Imagery EEG)",
-  "description": "A single-participant, 22-channel EEG recording of freeform motor imagery and idle states, sampled at 200 Hz and lasting about 0.4 hours. It is a BIDS conversion of one recording from a large motor imagery EEG dataset for brain-computer interface research. The signals are unchanged from the original deposit.",
-  "methods_description": "The original .mat recording was converted to BIDS with MNE (MNE-BIDS), leaving the signals unchanged. The result is one continuous BrainVision EEG recording with 22 EEG channels at 200 Hz.",
+  "description": "Raw 22-channel EEG recording of freeform two-state motor imagery (voluntary hand-stroke paradigm) from one participant, sampled at 200 Hz over about 0.40 hours. The recording is a BIDS conversion of one session from a larger collection of 75 motor imagery EEG sessions for brain-computer interface research. The data were converted from .mat to BrainVision format with MNE-BIDS, with signals left unchanged.",
+  "methods_description": "Continuous EEG was recorded from 22 channels at 200 Hz during a FreeForm two-state voluntary hand-stroke motor imagery paradigm. The original .mat file was converted to BIDS (BrainVision format) using MNE-BIDS, with signals unchanged and the participant anonymized.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,7 +15,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "motor imagery"
@@ -24,17 +27,10 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "idle state"
+      "term": "freeform paradigm"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -46,7 +42,7 @@
     {
       "identifier": "10.1038/sdata.2018.211",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001561",
@@ -57,6 +53,11 @@
       "identifier": "https://nemar.org/dataset/nm001561",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.c.3917698",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -65,7 +66,7 @@
     "eeg"
   ],
   "sizes": [
-    "25.2 MB (20 files)"
+    "31.87 GB (32601 files)"
   ],
   "formats": [
     ".eeg",
@@ -76,5 +77,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "28137e464316ed2a1d32b34b26416306c97401852299658b40f8686585fedba8"
+  "source_hash": "bf697cddb80ce0a529dc184f6dd7b532fca01596fb5122d3171ef713b1fd09ac"
 }
