@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Scoped ReferencesAndLinks to the paper DOI (10.1038/sdata.2018.211) and item DOI (10.6084/m9.figshare.5554552.v1) while retaining Figshare collection doi:10.6084/m9.figshare.c.3917698 provenance in README.md and EthicsApprovals.
+
 1.0.3	2026-12-21
   - Scrubbed participant alias and date code from derivatives/neuralreport/summary.json and report.html, replaced inaccurate collection reference in Name/README with Figshare 5554552.v1 and collection doi:10.6084/m9.figshare.c.3917698 (Kaya et al., 2018), updated .nemar/metadata.json sizes, and documented verbatim PMC6190745 ethics applicability.
 
