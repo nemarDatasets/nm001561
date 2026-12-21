@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001561-blue)](https://doi.org/10.82901/nemar.nm001561)
+
 # A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset)
 
 Raw EEG recording from 1 participant (`sub-01`) making voluntary left or right hand key strokes, with 0 sessions and 1 continuous BrainVision EEG recording (`sub-01_task-FREEFORM_eeg.vhdr`/`.vmrk`/`.eeg`, 25.15 MB binary). The recording is 0.3969 hours (1,428.995 s) long, uses task `FREEFORM`, contains 22 EEG channels (0 EOG/ECG/EMG/MISC/TRIG channels), and was sampled at 200 Hz.
