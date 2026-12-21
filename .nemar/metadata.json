@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset)",
-  "description": "A single-participant raw EEG recording of voluntary left or right hand key strokes (FreeForm two-state paradigm), taken from the large motor imagery EEG collection of Kaya et al. (2018). The recording contains 22 EEG channels sampled at 200 Hz for about 24 minutes, converted to BIDS from the original .mat file. No event markers are included, so the left and right key-stroke states are not labelled.",
-  "methods_description": "The original .mat recording from the FreeForm two-state paradigm (voluntary left or right hand key strokes) was converted to BIDS with MNE-BIDS and stored as BrainVision files. Signals were left unchanged and the participant was anonymized. The recording has 22 EEG channels sampled at 200 Hz and lasts 1,429 s.",
+  "description": "Raw 22-channel EEG recording from one participant performing voluntary left or right hand key strokes, converted to BIDS from the FREEFORM-2States item of the Kaya et al. (2018) motor imagery EEG collection. The continuous recording is about 24 minutes long, sampled at 200 Hz. It contains no event markers, so the left and right key-stroke states are not labelled.",
+  "methods_description": "A single .mat recording from the FreeForm two-state paradigm (voluntary left or right hand key strokes) was converted to BrainVision format and organized in BIDS with MNE-BIDS. Signals are unchanged, with 22 EEG channels sampled at 200 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,13 +21,13 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "voluntary movement"
-    },
-    {
-      "term": "hand key strokes"
-    },
-    {
       "term": "motor imagery"
+    },
+    {
+      "term": "voluntary hand movement"
+    },
+    {
+      "term": "key stroke"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7902a757acc4018669a97c6ccbdab6c32e5905a37f1476084a89fa75d51460c6"
+  "source_hash": "a35c4bcf5a2b1cafa03165c5b96720207bd150c432169209533dbe0fdc0d0aeb"
 }
