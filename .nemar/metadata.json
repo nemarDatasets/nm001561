@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset)",
-  "description": "A single-participant raw EEG recording of voluntary two-state hand-stroke motor imagery (FreeForm paradigm), drawn from a large motor imagery EEG dataset for brain-computer interfaces. It contains one continuous 22-channel recording of about 0.4 hours sampled at 200 Hz, converted to BIDS from the original figshare deposit.",
-  "methods_description": "The original .mat recording from the FreeForm two-state voluntary hand-stroke paradigm was converted to BIDS with MNE-BIDS, with signals unchanged. It is stored as BrainVision files with 22 EEG channels sampled at 200 Hz, and the participant is anonymized as sub-01.",
+  "description": "A single-participant raw EEG recording of voluntary left or right hand key strokes (FreeForm two-state paradigm), taken from the large motor imagery EEG collection of Kaya et al. (2018). The recording contains 22 EEG channels sampled at 200 Hz for about 24 minutes, converted to BIDS from the original .mat file. No event markers are included, so the left and right key-stroke states are not labelled.",
+  "methods_description": "The original .mat recording from the FreeForm two-state paradigm (voluntary left or right hand key strokes) was converted to BIDS with MNE-BIDS and stored as BrainVision files. Signals were left unchanged and the participant was anonymized. The recording has 22 EEG channels sampled at 200 Hz and lasts 1,429 s.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,19 +18,16 @@
       "term": "EEG"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "voluntary movement"
+    },
+    {
+      "term": "hand key strokes"
+    },
+    {
       "term": "motor imagery"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "FreeForm paradigm"
-    },
-    {
-      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -75,7 +72,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "858e6942deb9989ed5fd48a9dd3a8165cf7621891d81fe54d40ed69cfb60af06"
+  "source_hash": "7902a757acc4018669a97c6ccbdab6c32e5905a37f1476084a89fa75d51460c6"
 }
