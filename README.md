@@ -1,4 +1,4 @@
-# Experiment FREEFORM-2States (Freeform Motor Imagery EEG)
+# A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset)
 
 Raw EEG motor imagery recording from 1 participant (`sub-01`), with 0 sessions and 1 continuous BrainVision EEG recording (`sub-01_task-FREEFORM_eeg.vhdr`/`.vmrk`/`.eeg`, 25.15 MB binary). The recording is 0.3969 hours (1,428.995 s) long, uses task `FREEFORM`, contains 22 EEG channels (0 EOG/ECG/EMG/MISC/TRIG channels), and was sampled at 200 Hz.
 

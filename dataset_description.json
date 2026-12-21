@@ -1,5 +1,5 @@
 {
-  "Name": "Experiment FREEFORM-2States (Freeform Motor Imagery EEG)",
+  "Name": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset)",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -30,5 +30,5 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }

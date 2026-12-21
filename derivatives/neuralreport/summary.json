@@ -1,5 +1,5 @@
 {
-  "dataset_title": "Experiment FREEFORM-2States (Freeform Motor Imagery EEG)",
+  "dataset_title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset)",
   "qc_passed": true,
   "modality": "eeg",
   "tier": "light",
