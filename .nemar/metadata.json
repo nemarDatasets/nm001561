@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Experiment FREEFORM-2States (Freeform Motor Imagery EEG)",
-  "description": "Single-participant raw EEG recording of freeform two-state motor imagery (voluntary hand-stroke paradigm) from a 22-channel system sampled at 200 Hz, about 0.4 hours long. The recording is converted to BIDS from one session of the larger Kaya et al. (2018) motor imagery EEG collection for brain-computer interface research.",
-  "methods_description": "A single continuous 22-channel EEG recording at 200 Hz was made during the FreeForm two-state voluntary hand-stroke motor imagery paradigm. The original .mat file was converted to BrainVision format and BIDS using MNE-BIDS, with signals unchanged and the participant anonymized.",
+  "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces (Experiment FREEFORM-2States subset)",
+  "description": "A single-participant raw EEG recording of voluntary two-state hand-stroke motor imagery (FreeForm paradigm), drawn from a large motor imagery EEG dataset for brain-computer interfaces. It contains one continuous 22-channel recording of about 0.4 hours sampled at 200 Hz, converted to BIDS from the original figshare deposit.",
+  "methods_description": "The original .mat recording from the FreeForm two-state voluntary hand-stroke paradigm was converted to BIDS with MNE-BIDS, with signals unchanged. It is stored as BrainVision files with 22 EEG channels sampled at 200 Hz, and the participant is anonymized as sub-01.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,13 @@
       "term": "motor imagery"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "freeform paradigm"
+      "term": "FreeForm paradigm"
     },
     {
       "term": "BIDS"
@@ -74,5 +77,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "3bef68bf2e22a05882ca2d489a6f3a83973a929183487645f11b8de705f771a9"
+  "source_hash": "858e6942deb9989ed5fd48a9dd3a8165cf7621891d81fe54d40ed69cfb60af06"
 }
