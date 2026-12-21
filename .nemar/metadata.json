@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "FREEFORM motor imagery and idle-state 22-channel EEG recording (Figshare 4990364)",
+  "title": "Experiment FREEFORM-2States (Freeform Motor Imagery EEG)",
   "description": "A single-participant, 22-channel EEG recording of freeform motor imagery and idle states, sampled at 200 Hz and lasting about 0.4 hours. It is a BIDS conversion of one recording from a large motor imagery EEG dataset for brain-computer interface research. The signals are unchanged from the original deposit.",
   "methods_description": "The original .mat recording was converted to BIDS with MNE (MNE-BIDS), leaving the signals unchanged. The result is one continuous BrainVision EEG recording with 22 EEG channels at 200 Hz.",
   "license": "CC0-1.0",
@@ -65,7 +65,7 @@
     "eeg"
   ],
   "sizes": [
-    "31.87 GB (32601 files)"
+    "25.2 MB (20 files)"
   ],
   "formats": [
     ".eeg",

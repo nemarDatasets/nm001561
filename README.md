@@ -1,19 +1,20 @@
-# FREEFORM motor imagery and idle-state 22-channel EEG recording (Figshare 4990364)
+# Experiment FREEFORM-2States (Freeform Motor Imagery EEG)
 
-Raw EEG motor imagery recording from 1 participant (`sub-01`), with 0 sessions and 1 continuous BrainVision EEG recording. The recording is 0.3969 hours long, uses task `FREEFORM`, contains 22 EEG channels, and was sampled at 200 Hz.
+Raw EEG motor imagery recording from 1 participant (`sub-01`), with 0 sessions and 1 continuous BrainVision EEG recording (`sub-01_task-FREEFORM_eeg.vhdr`/`.vmrk`/`.eeg`, 25.15 MB binary). The recording is 0.3969 hours (1,428.995 s) long, uses task `FREEFORM`, contains 22 EEG channels (0 EOG/ECG/EMG/MISC/TRIG channels), and was sampled at 200 Hz.
 
 ## Source
-- Upstream record: https://doi.org/10.6084/m9.figshare.5554552.v1 (version 1)
+- Upstream record: https://doi.org/10.6084/m9.figshare.5554552.v1 (version 1), part of the 75-session motor imagery EEG BCI collection (`doi:10.6084/m9.figshare.c.3917698`) described in Kaya et al. (2018, *Scientific Data*, `doi:10.1038/sdata.2018.211`, `PMC6190745`).
 - License: CC0-1.0
 
 ## Conversion
-- Converted 1 `.mat` recording file to BIDS using MNE, signals unchanged.
-- Participants: 1 (`sub-01`); sessions: 0.
-- Recordings: 1 continuous BrainVision EEG recording (`task-FREEFORM`), 0.3969 hours.
-- Channels: 22 EEG channels per recording; sampling rate: 200 Hz.
+- Converted 1 `.mat` recording file (FreeForm two-state voluntary hand-stroke paradigm) to BIDS using MNE (`MNE-BIDS`), signals unchanged, anonymized as `sub-01`.
+- Participants: 1 (`sub-01`; `age`/`sex`/`handedness`/`weight`/`height` recorded as `n/a`); sessions: 0.
+- Recordings: 1 continuous BrainVision EEG recording (`task-FREEFORM`), 0.3969 hours (1,428.995 s).
+- Channels: 22 `EEG` channels (`EEG001`–`EEG022`) per recording; sampling rate: 200 Hz; `PowerLineFrequency`, `EEGReference`, `EEGGround`: `n/a`.
 
 ## Ethics
-- All experiments were approved by the Ethics Committees of Toros University and Mersin University in the city of Mersin, Turkey (Kaya et al., 2018, *Scientific Data*, `doi:10.1038/sdata.2018.211`).
+- Kaya et al. (2018, *Scientific Data*, `doi:10.1038/sdata.2018.211`, `PMC6190745`) explicitly documents the FreeForm recording sessions in Figshare collection `doi:10.6084/m9.figshare.c.3917698` (linked from `doi:10.6084/m9.figshare.5554552.v1`) and states:
+  > "All experiments were approved by the Ethics Committees of Toros University and Mersin University in the city of Mersin, Turkey. 13 individuals between the ages of 20 and 35 participated in the study. The participants were all healthy volunteers from students studying in the engineering and science programs of Toros University and Mersin University. ... All participants were informed about the purpose and the procedures of the experiments and had given written consent to the collection of data. The names of all participants have been hereby anonymized."
 
 ## Directory layout
 

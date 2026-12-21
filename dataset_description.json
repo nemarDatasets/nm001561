@@ -1,5 +1,5 @@
 {
-  "Name": "FREEFORM motor imagery and idle-state 22-channel EEG recording (Figshare 4990364)",
+  "Name": "Experiment FREEFORM-2States (Freeform Motor Imagery EEG)",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -11,10 +11,12 @@
     "Hilmi Yanar"
   ],
   "EthicsApprovals": [
-    "All experiments were approved by the Ethics Committees of Toros University and Mersin University in the city of Mersin, Turkey (Kaya et al., 2018, Scientific Data, doi:10.1038/sdata.2018.211)."
+    "All experiments were approved by the Ethics Committees of Toros University and Mersin University in the city of Mersin, Turkey (Kaya et al., 2018, Scientific Data, doi:10.1038/sdata.2018.211, PMC6190745; FreeForm session deposit doi:10.6084/m9.figshare.5554552.v1 in Figshare collection doi:10.6084/m9.figshare.c.3917698): 'All experiments were approved by the Ethics Committees of Toros University and Mersin University in the city of Mersin, Turkey. ... All participants were informed about the purpose and the procedures of the experiments and had given written consent to the collection of data. The names of all participants have been hereby anonymized.'"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1038/sdata.2018.211"
+    "https://doi.org/10.1038/sdata.2018.211",
+    "https://doi.org/10.6084/m9.figshare.5554552.v1",
+    "https://doi.org/10.6084/m9.figshare.c.3917698"
   ],
   "GeneratedBy": [
     {
@@ -29,5 +31,5 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
