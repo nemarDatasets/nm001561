@@ -4,6 +4,8 @@ Raw EEG recording from 1 participant (`sub-01`) making voluntary left or right h
 
 This subset is the FREEFORM item of the Kaya et al. (2018) collection: voluntary left or right hand key strokes, not motor imagery. It belongs to that motor imagery EEG collection, and the dataset Name keeps the collection title.
 
+This copy has no event markers: the `.vmrk` file lists no markers and there is no `events.tsv`, so the left and right key-stroke states are not labelled.
+
 ## Source
 - Upstream record: https://doi.org/10.6084/m9.figshare.5554552.v1 (version 1), part of the 75-session motor imagery EEG BCI collection (`doi:10.6084/m9.figshare.c.3917698`) described in Kaya et al. (2018, *Scientific Data*, `doi:10.1038/sdata.2018.211`, `PMC6190745`).
 - License: CC0-1.0
